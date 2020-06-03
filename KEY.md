@@ -19,29 +19,37 @@ These are per joint and use the joint count in the header.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 2 | UInt16| Scale X Index. |
-| -0x02 | 2 | UInt16| Scale Y Index. |
-| -0x04 | 2 | UInt16| Scale Z Index. |
-| -0x06 | 2 | UInt16| Rotation X Index|
-| -0x08 | 2 | UInt16| Rotation Y Index|
-| -0x0A | 2 | UInt16| Rotation Z Index|
-| -0x0C | 2 | UInt16| Scale X Index|
-| -0x0E | 2 | UInt16| Scale Y Index |
-| -0x10 | 2 | UInt16| Scale Z Index|
+| -0x00 | 4 | UInt32| Scale X Index. |
+| -0x04 | 4 | UInt32| Scale Y Index. |
+| -0x08 | 4 | UInt32| Scale Z Index. |
+| -0x0A | 4 | UInt32| Rotation X Index|
+| -0x0E | 4 | UInt32| Rotation Y Index|
+| -0x12 | 4 | UInt32| Rotation Z Index|
+| -0x16 | 4 | UInt32| Scale X Index|
+| -0x1A | 4 | UInt32| Scale Y Index |
+| -0x1E | 4 | UInt32| Scale Z Index|
+
 
 ### Joint Key Counter Table
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 4 | UInt32| Scale X Count. |
-| -0x04 | 4 | UInt32| Scale Y Count. |
-| -0x08 | 4 | UInt32| Scale Z Count. |
-| -0x0A | 4 | UInt32| Rotation X Count |
-| -0x0E | 4 | UInt32| Rotation Y Count |
-| -0x12 | 4 | UInt32| Rotation Z Count |
-| -0x16 | 4 | UInt32| Scale X Count |
-| -0x1A | 4 | UInt32| Scale Y Count |
-| -0x1E | 4 | UInt32| Scale Z Count |
+| -0x00 | 2 | KeyFlags| Scale X Flags. |
+| -0x02 | 2 | KeyFlags| Scale Y Flags. |
+| -0x04 | 2 | KeyFlags| Scale Z Flags. |
+| -0x06 | 2 | KeyFlags| Rotation X Flags|
+| -0x08 | 2 | KeyFlags| Rotation Y Flags|
+| -0x0A | 2 | KeyFlags| Rotation Z Flags|
+| -0x0C | 2 | KeyFlags| Scale X Flags|
+| -0x0E | 2 | KeyFlags| Scale Y Flags|
+| -0x10 | 2 | KeyFlags| Scale Z Flags|
+
+
+## KeyFlags
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 1| byte| Slope flags. If 0x80, read outslope. |
+| -0x00 | 1| byte| Key Count. |
 
 ### Key Data
 
