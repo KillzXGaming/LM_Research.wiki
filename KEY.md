@@ -45,7 +45,9 @@ These are per joint and use the joint count in the header.
 
 ### Key Data
 
-Data types vary depending on what is being read
+Data types vary depending on what is being read. 
+To find the data, you seek the proper type offset,
+then you add the begin index times the data size (2 for rotation, 4 for the other types)
 
 ## Rotation
 
@@ -63,7 +65,7 @@ else
 | -0x02 | 2 | UInt16| Value. |
 | -0x04 | 2 | UInt16| Slope. |
 
-## Translation and scale
+## Translation & Scale
 
 if frame amount is 1
 
