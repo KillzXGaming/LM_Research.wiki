@@ -72,7 +72,7 @@ else
 | -0x00 | 2 | UInt16| Frame. |
 | -0x02 | 2 | UInt16| Value. |
 | -0x04 | 2 | UInt16| In Slope. |
-if joint slope flags == 0x80
+if joint slope flags = 0x80
 | -0x06 | 2 | UInt16| Out Slope. |
 
 To get the value and slope as floats, multiply by 0.001533981f.
@@ -92,5 +92,5 @@ else
 | -0x00 | 4| Float| Frame. |
 | -0x04 | 4| Float| Value. |
 | -0x08 | 4| Float| Slope. |
-if joint slope flags == 0x80
+if joint slope flags = 0x80
 | -0x0A | 4 | Float| Out Slope. |
