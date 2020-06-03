@@ -65,6 +65,8 @@ else
 | -0x02 | 2 | UInt16| Value. |
 | -0x04 | 2 | UInt16| Slope. |
 
+To get the value and slope as floats, multiply by 0.001533981f.
+
 ## Translation & Scale
 
 if frame amount is 1
