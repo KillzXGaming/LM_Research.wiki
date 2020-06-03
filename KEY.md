@@ -9,8 +9,8 @@
 | -0x0A | 4 | UInt32| Scale Key Data Offset. |
 | -0x0E | 4 | UInt32| Rotation Key Data Offset. |
 | -0x12 | 4 | UInt32| Translation Key Data Offset. |
-| -0x16 | 4 | UInt32| Key Start Index List Offset. (9 values per joint) |
-| -0x1A | 4 | UInt32| Key Count Index List Offset. (9 values per joint) |
+| -0x16 | 4 | UInt32| Key Start Index List Offset. (per joint) |
+| -0x1A | 4 | UInt32| Key Count Index List Offset. (per joint) |
 
 To get the key data, you must first get the counter and index tables.
 These are per joint and use the joint count in the header.
