@@ -3,7 +3,7 @@
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
 | -0x00 | 4| UInt32| Joint Count. |
-| -0x04 | 2 | UInt16| Unknown. |
+| -0x04 | 2 | UInt16| FrameCount. |
 | -0x06 | 2 | UInt16| Unknown. |
 | -0x08 | 4 | UInt32| Animation flags which configure looping. |
 | -0x0A | 4 | UInt32| Scale Key Data Offset. |
