@@ -27,7 +27,7 @@ These are per joint and use the joint count in the header.
 | -0x0A | 2 | UInt16| Rotation Z Index|
 | -0x0C | 2 | UInt16| Scale X Index|
 | -0x0E | 2 | UInt16| Scale Y Index |
-| -0x1A | 2 | UInt16| Scale Z Index|
+| -0x10 | 2 | UInt16| Scale Z Index|
 
 ### Joint Key Counter Table
 
