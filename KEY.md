@@ -12,6 +12,12 @@
 | -0x16 | 4 | UInt32| Key Start Index List Offset. (per joint) |
 | -0x1A | 4 | UInt32| Key Count Index List Offset. (per joint) |
 
+## Animation Flags
+| Value| Description |
+| --- | --- |
+| 0x2 | Loop. |
+| 0x3 | No Loop. |
+
 To get the key data, you must first get the counter and index tables.
 These are per joint and use the joint count in the header.
 
