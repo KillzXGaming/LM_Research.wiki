@@ -7,10 +7,10 @@ These files are shape/vertex animations which store key and blend information us
 | -0x06 | 2 | UInt32| Animation Flags. (0 or 1) |
 | -0x08 | 2 | UInt16| Shape Count. |
 | -0x0A | 6 | Byte|  Padding. |
-| -0x10 | 4 | UInt32| Blend Key Data Offset. |
-| -0x14 | 4 | UInt32| Blend Key Index List Offset. |
-| -0x18 | 4 | UInt32| Blend Key Count Index List Offset. |
-| -0x1C | 4 | UInt32| Shape Index List Offset. (Determines which blend indices/counts to use per shape)) |
+| -0x10 | 4 | UInt32| [Blend Key Data Offset.](https://github.com/KillzXGaming/LM_Research/wiki/SLK#blend-index-list) |
+| -0x14 | 4 | UInt32| [Blend Key Index List Offset.](https://github.com/KillzXGaming/LM_Research/wiki/SLK#shape-index-list) |
+| -0x18 | 4 | UInt32| [Blend Key Count Index List Offset.](https://github.com/KillzXGaming/LM_Research/wiki/SLK#blend-count-list) |
+| -0x1C | 4 | UInt32| [Shape Index List Offset.](https://github.com/KillzXGaming/LM_Research/wiki/SLK#shape-index-list) (Determines which blend indices/counts to use per shape)) |
 
 ## Shape Index List
 
