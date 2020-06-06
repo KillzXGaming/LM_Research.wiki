@@ -6,11 +6,11 @@
 | -0x04 | 2 | UInt16| Frame Count. |
 | -0x06 | 2 | UInt16| Frame Speed/Delay. |
 | -0x08 | 4 | UInt32| [Animation Flags (configure looping).](https://github.com/KillzXGaming/LM_Research/wiki/KEY#animation-flags) |
-| -0x0A | 4 | UInt32| Scale Key Data Offset. |
-| -0x0E | 4 | UInt32| Rotation Key Data Offset. |
-| -0x12 | 4 | UInt32| Translation Key Data Offset. |
-| -0x16 | 4 | UInt32| Key Start Index List Offset. (per joint) |
-| -0x1A | 4 | UInt32| Key Count Index List Offset. (per joint) |
+| -0x0A | 4 | UInt32| [Scale Key Data Offset.](https://github.com/KillzXGaming/LM_Research/wiki/KEY#key-data) |
+| -0x0E | 4 | UInt32| [Rotation Key Data Offset.](https://github.com/KillzXGaming/LM_Research/wiki/KEY#key-data) |
+| -0x12 | 4 | UInt32| [Translation Key Data Offset.](https://github.com/KillzXGaming/LM_Research/wiki/KEY#key-data) |
+| -0x16 | 4 | UInt32| [Key Start Index List Offset. (per joint)](https://github.com/KillzXGaming/LM_Research/wiki/KEY#joint-key-begin-index-table) |
+| -0x1A | 4 | UInt32| [Key Count Index List Offset. (per joint)](https://github.com/KillzXGaming/LM_Research/wiki/KEY#joint-key-counter-table) |
 
 ## Animation Flags
 | Value| Description |
