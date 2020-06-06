@@ -4,7 +4,7 @@ These files are shape/vertex animations which store key and blend information us
 | --- | --- | --- | --- |
 | -0x00 | 4| UInt32| Padding. (always 0) |
 | -0x04 | 2 | UInt16| Frame Count. |
-| -0x06 | 2 | UInt32| Animation Flags. (0 or 1) |
+| -0x06 | 2 | UInt16| Animation Flags. (0 or 1) |
 | -0x08 | 2 | UInt16| Shape Count. |
 | -0x0A | 6 | Byte|  Padding. |
 | -0x10 | 4 | UInt32| [Blend Key Data Offset.](https://github.com/KillzXGaming/LM_Research/wiki/SLK#blend-index-list) |
