@@ -4,10 +4,12 @@ Path animation files.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x09 | 6 | Track | Position X |
-| -0x08 | 6 | Track | Position Y |
-| -0x0A | 6 | Track | Position Z |
-| -0x0C | 6 | Track | Unknown track. (Maybe control point or slope) |
+| -0x00 | 2 | UInt16 | Frame Count |
+| -0x02 | 2 | UInt16 | Padding |
+| -0x04 | 6 | Track | Position X |
+| -0x0A | 6 | Track | Position Y |
+| -0x10 | 6 | Track | Position Z |
+| -0x16 | 6 | Track | Unknown track. (Maybe control point or slope) |
 | -0x1C | 6 | Track | Unknown track. (Maybe control point or slope) |
 | -0x22 | 6 | Track | Unknown track. (Maybe control point or slope) |
 | -0x28 | 4 | UInt32| KeyDataOffset |
