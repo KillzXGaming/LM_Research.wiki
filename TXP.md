@@ -26,3 +26,6 @@ After the header is the material animation groups.
 
 Key data is used to index different textures.
 These are simply a list of UInt16s. Use the key data offsets per group and loop by key count.
+
+### Used resources
+https://github.com/opeyx/Dolhouse/blob/master/Dolhouse/Dolhouse/Engine/TXP.cs
