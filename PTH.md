@@ -6,7 +6,7 @@ Path animation files.
 | --- | --- | --- | --- |
 | -0x00 | 2 | UInt16| Frame Count. |
 | -0x02 | 4 | UInt32| Unknown, usually 1. |
-| -0x06 | 4 | UInt32| Unknown 2. (A count for unknown offset section?) |
+| -0x06 | 4 | UInt32| Unknown. |
 | -0x08 | 6 | Track | Position X |
 | -0x0A | 6 | Track | Position Y |
 | -0x0C | 6 | Track | Position Z |
