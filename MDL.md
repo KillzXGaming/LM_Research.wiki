@@ -110,6 +110,8 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x0A | 2| UInt16 | MatrixCount. |
 | -0x0C | 20| UInt16[10]| MatrixIndices. |
 
+**Note if matrix index is 0xFF and in range of the matrix count, that means it uses the previous packet in the current index it is at.**
+
 ## Material
 
 | Offset | Size | Type | Description |
