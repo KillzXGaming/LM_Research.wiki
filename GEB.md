@@ -16,8 +16,8 @@ This file format (Ghost Entity Beacon) controls glow sprites used by ghosts. The
 | -0x08 | 48 | Point[4]| Sprite points (controls size of sprite). |
 | -0x38 | 32 | Vector2[4]| Texture coordinates. Scales by 2 and wrap mode mirrors. |
 | -0x58 | 4 | Float| Glow sprite fade intensity. |
-| -0x5C | 4 | Float| Unknown 1 |
-| -0x60 | 4 | Float| Unknown 2 |
+| -0x5C | 4 | Float| Position X (Relative to the bone connected)  |
+| -0x60 | 4 | Float| Position Y (Relative to the bone connected) |
 
 ## Point
 | Offset | Size | Type | Description |
