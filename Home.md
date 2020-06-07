@@ -10,4 +10,6 @@ Welcome to the LM_Research wiki!
 
 - TMB [(Timing Animations)](https://github.com/KillzXGaming/LM_Research/wiki/TMB)
 
+- TXP[(Texture Pattern Animations)](https://github.com/KillzXGaming/LM_Research/wiki/TXP)
+
 - SLK [(Shape Key Animations)](https://github.com/KillzXGaming/LM_Research/wiki/SLK)
