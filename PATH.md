@@ -2,14 +2,14 @@
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 4 | UInt32 | Entry Count |
+| -0x00 | 4 | UInt32 | Point Count |
 | -0x04 | 4 | UInt32 | Data Value Count |
 | -0x04 | 4 | UInt32 | Data Offset|
-| -0x04 | 4 | UInt32 | Data Size (per entry)|
+| -0x04 | 4 | UInt32 | Data Size (per point)|
 
-Directly after header is index information.
+Directly after header is point information.
 
-## Index Info
+## Point Info
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
