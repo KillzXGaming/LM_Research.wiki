@@ -34,7 +34,7 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x50 | 4 | UInt32  | [Colors Offset](https://github.com/KillzXGaming/LM_Research/wiki/MDL#colors)|
 | -0x54 | 4 | UInt32  | [TexCoords Offset](https://github.com/KillzXGaming/LM_Research/wiki/MDL#texcoords)|
 | -0x58 | 4 | Byte[8] | Padding |
-| -0x60 | 4 | UInt32 | Offset to texture offset array.|
+| -0x60 | 4 | UInt32 | [Offset to texture offset array.](https://github.com/KillzXGaming/LM_Research/wiki/MDL#texture-offset)|
 | -0x64 | 4 |  Byte[4]| Padding |
 | -0x68 | 4 |  UInt32 | [Material](https://github.com/KillzXGaming/LM_Research/wiki/MDL#material) Offset|
 | -0x6A | 4 |  UInt32 | [Sampler](https://github.com/KillzXGaming/LM_Research/wiki/MDL#sampler) Offset|
@@ -136,11 +136,11 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x06 | 1| Byte|Unknown. |
 | -0x07 | 1| Byte|Unknown. |
 
-## Texture Offset
+## Texture Offsets
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 4 * | UInt32[Count] | Texture Offsets|
+| -0x00 | 4 * | UInt32[Count] | [Texture](https://github.com/KillzXGaming/LM_Research/wiki/MDL#texture) Offsets|
 
 ## Texture
 
