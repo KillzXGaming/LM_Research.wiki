@@ -1,4 +1,4 @@
-This file format (Glow Entity Beacon) controls glow sprites used by ghosts. These sprites attach to mdl bones.
+This file format (Glow Entity Beacon) controls glow sprites used by ghosts and some items. These sprites attach to mdl bones.
 
 ## Header
 | Offset | Size | Type | Description |
