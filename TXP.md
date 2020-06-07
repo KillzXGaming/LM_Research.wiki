@@ -1,4 +1,4 @@
-These control texture pattern animations by switching materials and texture indices found in .mdl files.
+These control texture pattern animations by switching texture indices found in .mdl files.
 
 ## Header
 
