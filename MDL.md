@@ -178,6 +178,31 @@ This is used for joint transformations (invert and/or transpose if necessary) an
 | -0x00 | 2 * Count| UInt16[Count]| An array of joint indices used. Use the weight count table to read these. |
 
 
+## Packet Data
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 1| Byte| Op Code|
+| -0x01 | 2| UInt16| Vertex Count|
+
+Note if op code is 0, skip to next one
+
+## Vertex Data
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 1| Byte| Tex0 Matrix Index|
+| -0x01 | 1| Byte| Tex1 Matrix Index|
+| -0x02 | 2| UInt16| Position Index|
+if normals count > 0
+| -0x04 | 2| UInt16| Normal Index|
+if colors count > 0
+| -0x06 | 2| UInt16| Color Index|
+if texcoords count > 0
+| -0x08 | 2| UInt16| TexCoord Index|
+
+# Common
+
 ## Color8
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
