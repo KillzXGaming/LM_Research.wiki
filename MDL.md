@@ -42,7 +42,7 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x72 | 4 |  UInt32 | [Draw Elements](https://github.com/KillzXGaming/LM_Research/wiki/MDL#draw-element) Offset|
 | -0x76 | 4 | Byte[8] | Padding |
 
-Note shapes may have additional packet data twice the header count. These are used for LOD meshes which have their own vertex data layout.
+**Note shapes may have additional packet data twice the header count. These are used for LOD meshes which have their own vertex data layout.**
 
 ## Positions
 
@@ -79,6 +79,8 @@ Note shapes may have additional packet data twice the header count. These are us
 | -0x08 | 2| UInt16 | Draw Element Count |
 | -0x0A | 2| UInt16 | Draw Element Begin Index |
 | -0x0C | 4| UInt32 | Padding |
+
+**Index shift values start at the current node index then move to the next one based on the value.**
 
 ## Draw Element
 
