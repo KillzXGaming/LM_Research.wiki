@@ -13,7 +13,7 @@ Path animation files.
 | -0x1C | 6 | Track | Unknown track. (Maybe control point or slope) |
 | -0x22 | 6 | Track | Unknown track. (Maybe control point or slope) |
 | -0x28 | 4 | UInt32| KeyDataOffset |
-| -0x2C | 4 | UInt32| UnknownOffset. (Some simple files have empty data inside) |
+| -0x2C | 4 | UInt32| UnknownOffset. (Empty if last 3 tracks are 0. ) |
 
 ## Track
 
@@ -21,7 +21,7 @@ Path animation files.
 | --- | --- | --- | --- |
 | -0x00 | 2 | UInt16| Key Count. |
 | -0x02 | 2| UInt16| Start Index. |
-| -0x06 | 2 | UInt16| Element Count. 1 for constant, 3 for frame, value,slope |
+| -0x06 | 2 | UInt16| Element Count. 1 for constant, 3 for frame, value, slope |
 
 ## Key Data
 
