@@ -13,12 +13,12 @@ Directly after header is index information.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 2| UInt16| Index|
-| -0x02 | 2| UInt16| Index|
+| -0x00 | 2| UInt16| Unknown (192) |
+| -0x02 | 2| UInt16| Unknown |
 | -0x04 | 2| UInt16| Index|
 | -0x06 | 2| UInt16| Index|
-| -0x08 | 2| UInt16| Index|
-| -0x0A | 2| UInt16| Index|
+| -0x08 | 2| UInt16| Unknown Index (increases by 4)|
+| -0x0A | 2| UInt16| Unknown |
 
 ## Data
 
