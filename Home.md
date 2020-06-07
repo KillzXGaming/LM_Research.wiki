@@ -4,7 +4,7 @@ Welcome to the LM_Research wiki!
 
 ### Model
 
-- MDL (Actor Models)[https://github.com/KillzXGaming/LM_Research/wiki]
+- MDL ([Actor Models])(https://github.com/KillzXGaming/LM_Research/wiki)
 
 ### Glow
 
