@@ -46,25 +46,25 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 12 * Count | Vector3[Count ] | Vertex Positions. |
+| -0x00 | 12 * Count | [Vector3[Count ]](https://github.com/KillzXGaming/LM_Research/wiki/MDL#vector3) | Vertex Positions. |
 
 ## Normals
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 12 * Count | Vector3[Count ] | Vertex Normals. |
+| -0x00 | 12 * Count | [Vector3[Count ]](https://github.com/KillzXGaming/LM_Research/wiki/MDL#vector3) | Vertex Normals. |
 
 ## Colors
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 4* Count | Color8[Count ] | Vertex Colors. |
+| -0x00 | 4* Count | [Color8[Count ]](https://github.com/KillzXGaming/LM_Research/wiki/MDL#color8) | Vertex Colors. |
 
 ## TexCoords
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 8* Count | Vector2[Count] | Vertex Normals. |
+| -0x00 | 8* Count | [Vector2[Count]](https://github.com/KillzXGaming/LM_Research/wiki/MDL#vector2) | Vertex Normals. |
 
 ## Scene Graph Node
 
@@ -103,7 +103,7 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 4| Color8| Diffuse Color|
+| -0x00 | 4| [Color8](https://github.com/KillzXGaming/LM_Research/wiki/MDL#color8)| Diffuse Color|
 | -0x04 | 2| UInt16 | Unknown |
 | -0x06 | 1| Byte|Alpha Flags|
 | -0x07 | 1| Byte|Tev Stage Count|
