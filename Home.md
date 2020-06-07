@@ -2,6 +2,10 @@ Welcome to the LM_Research wiki!
 
 ## File Formats
 
+### Model
+
+- MDL (Actor Models)[https://github.com/KillzXGaming/LM_Research/wiki]
+
 ### Glow
 
 - GEB [(Glow Entity Beacons)](https://github.com/KillzXGaming/LM_Research/wiki/GEB)
