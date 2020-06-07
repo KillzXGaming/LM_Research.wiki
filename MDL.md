@@ -42,6 +42,29 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x72 | 4 |  UInt32 | Draw Elements Offset|
 | -0x76 | 4 | Byte[8] | Padding |
 
+## Positions
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 12 * Count | Vector3[Count ] | Vertex Positions. |
+
+## Normals
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 12 * Count | Vector3[Count ] | Vertex Normals. |
+
+## Colors
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 4* Count | Color8[Count ] | Vertex Colors. |
+
+## TexCoords
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 8* Count | Vector2[Count] | Vertex Normals. |
 
 ## Scene Graph Node
 
@@ -76,6 +99,25 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x0A | 2| UInt16 | MatrixCount. |
 | -0x0C | 20| UInt16[10]| MatrixIndices. |
 
+## Material
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 4| Color8| Diffuse Color|
+| -0x04 | 2| UInt16 | Unknown |
+| -0x06 | 1| Byte|Alpha Flags|
+| -0x07 | 1| Byte|Tev Stage Count|
+| -0x08 | 1| Byte|Unknown. |
+| -0x20 | 32 * Count| TevStage[Count]| Tev  Stages. |
+
+## Tev Stage
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 0| UInt16 | Unknown |
+| -0x02 | 2| UInt16 | Sampler Index|
+| -0x04 | 28| Float[7]| Unknown. |
+
 ## Sampler
 
 | Offset | Size | Type | Description |
@@ -86,3 +128,48 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x05 | 1| Byte|WrapModeV|
 | -0x06 | 1| Byte|Unknown. |
 | -0x07 | 1| Byte|Unknown. |
+
+## Matrix Data
+
+Stores a 3x4 inverted matrix from 12 float values.
+This is used for joint transformations (invert and/or transpose if necessary) and transforming rigid vertices (single weight).
+
+## Weight Table Count
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 1 * Count| Byte[Count]| An array of counts used for skinning a vertex. |
+
+## Weight Values
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 4 * Count| Float[Count]| An array of weights used. Use the weight count table to read these. |
+
+## Joint Indices
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 2 * Count| UInt16[Count]| An array of joint indices used. Use the weight count table to read these. |
+
+
+## Color8
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 1| Byte| R|
+| -0x01 | 1| Byte| G|
+| -0x02 | 1| Byte| B|
+| -0x03 | 1| Byte| A|
+
+## Vector2
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 4| Float| X|
+| -0x04 | 4| Float| Y|
+
+## Vector3
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 4| Float| X|
+| -0x04 | 4| Float| Y|
+| -0x08 | 4| Float| Z|
