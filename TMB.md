@@ -1,3 +1,5 @@
+This format controls timing animations
+
 ## Header
 
 | Offset | Size | Type | Description |
@@ -32,3 +34,6 @@ else if element count is 3
 | -0x00 | 4| Float| Frame. |
 | -0x04 | 4| Float| Value. |
 | -0x08 | 4| Float| Slope. |
+
+### Used Resources
+https://github.com/opeyx/Dolhouse/blob/master/Dolhouse/Dolhouse/Engine/TMB.cs
