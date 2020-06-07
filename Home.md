@@ -2,7 +2,11 @@ Welcome to the LM_Research wiki!
 
 ## File Formats
 
-- GEB [(Ghost Entity Beacons)](https://github.com/KillzXGaming/LM_Research/wiki/GEB)
+### Glow
+
+- GEB [(Glow Entity Beacons)](https://github.com/KillzXGaming/LM_Research/wiki/GEB)
+
+### Animations
 
 - KEY [(Skeleton Key Animations)](https://github.com/KillzXGaming/LM_Research/wiki/KEY)
 
