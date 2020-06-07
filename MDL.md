@@ -23,22 +23,22 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x28 | 2 | UInt16  | Material Count |
 | -0x2A | 2 | UInt16  | Shape Count |
 | -0x2C | 4 | Byte[4] | Padding |
-| -0x30 | 4 | UInt32  | Scene Graph Nodes Offset|
-| -0x34 | 4 | UInt32  | Packets Offset|
-| -0x38 | 4 | UInt32  | Inverse Matrices Offset|
-| -0x3C | 4 | UInt32  | Weights Offset|
-| -0x40 | 4 | UInt32  | Joint Indices Offset|
-| -0x44 | 4 | UInt32  | Weight Count Table Offset|
-| -0x48 | 4 | UInt32  | Positions Offset|
-| -0x4C | 4 | UInt32  | Normals Offset|
-| -0x50 | 4 | UInt32  | Colors Offset|
-| -0x54 | 4 | UInt32  | TexCoords Offset|
+| -0x30 | 4 | UInt32  | [Scene Graph Nodes](https://github.com/KillzXGaming/LM_Research/wiki/MDL#scene-graph-node) Offset|
+| -0x34 | 4 | UInt32  | [Packets](https://github.com/KillzXGaming/LM_Research/wiki/MDL#packet) Offset|
+| -0x38 | 4 | UInt32  | [Inverse Matrices](https://github.com/KillzXGaming/LM_Research/wiki/MDL#matrix-data) Offset|
+| -0x3C | 4 | UInt32  | [Weights](https://github.com/KillzXGaming/LM_Research/wiki/MDL#weight-values) Offset|
+| -0x40 | 4 | UInt32  | [Joint Indices](https://github.com/KillzXGaming/LM_Research/wiki/MDL#joint-indices) Offset|
+| -0x44 | 4 | UInt32  | [Weight Count Table](https://github.com/KillzXGaming/LM_Research/wiki/MDL#weight-table-count) Offset|
+| -0x48 | 4 | UInt32  | [Positions](https://github.com/KillzXGaming/LM_Research/wiki/MDL#positions) Offset|
+| -0x4C | 4 | UInt32  | [Normals Offset](https://github.com/KillzXGaming/LM_Research/wiki/MDL#normals)|
+| -0x50 | 4 | UInt32  | [Colors Offset](https://github.com/KillzXGaming/LM_Research/wiki/MDL#colors)|
+| -0x54 | 4 | UInt32  | [TexCoords Offset](https://github.com/KillzXGaming/LM_Research/wiki/MDL#texcoords)|
 | -0x58 | 4 | Byte[8] | Padding |
 | -0x60 | 4 | UInt32 | Offset to texture offset array.|
 | -0x64 | 4 |  Byte[4]| Padding |
-| -0x68 | 4 |  UInt32 | Material Offset|
-| -0x6A | 4 |  UInt32 | Sampler Offset|
-| -0x6E | 4 |  UInt32 | Shape Offset|
+| -0x68 | 4 |  UInt32 | [Material](https://github.com/KillzXGaming/LM_Research/wiki/MDL#material) Offset|
+| -0x6A | 4 |  UInt32 | [Sampler](https://github.com/KillzXGaming/LM_Research/wiki/MDL#sampler) Offset|
+| -0x6E | 4 |  UInt32 | [Shape](https://github.com/KillzXGaming/LM_Research/wiki/MDL#shape) Offset|
 | -0x72 | 4 |  UInt32 | Draw Elements Offset|
 | -0x76 | 4 | Byte[8] | Padding |
 
@@ -46,7 +46,7 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 12 * Count | [Vector3[Count ]](https://github.com/KillzXGaming/LM_Research/wiki/MDL#vector3) | Vertex Positions. |
+| -0x00 | 12 * Count | [Vector3[Count ]](https://github.com/KillzXGaming/LM_Research/wiki/MDL#vector3) | Vertex Positions. 
 
 ## Normals
 
@@ -77,6 +77,13 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x08 | 2| UInt16 | Draw Element Count |
 | -0x0A | 2| UInt16 | Draw Element Begin Index |
 | -0x0C | 4| UInt32 | Padding |
+
+## Draw Element
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 2| UInt16 | Material Index |
+| -0x02 | 2| UInt16 | Shape Index|
 
 ## Shape
 
