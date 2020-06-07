@@ -42,6 +42,8 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x72 | 4 |  UInt32 | [Draw Elements](https://github.com/KillzXGaming/LM_Research/wiki/MDL#draw-element) Offset|
 | -0x76 | 4 | Byte[8] | Padding |
 
+Note shapes may have additional packet data twice the header count. These are used for LOD meshes which have their own vertex data layout.
+
 ## Positions
 
 | Offset | Size | Type | Description |
@@ -189,16 +191,21 @@ Note if op code is 0, skip to next one
 
 ## Vertex Data
 
-| Offset | Size | Type | Description |
-| --- | --- | --- | --- |
-| -0x00 | 1| Byte| Tex0 Matrix Index|
-| -0x01 | 1| Byte| Tex1 Matrix Index|
+| Size | Type | Description |
+| -1| Byte| Tex0 Matrix Index?|
+| -1| Byte| Tex1 Matrix Index?|
+| -2| UInt16| Position Index|
+| -2| UInt16| Normal Index (only if header has normals)|
+| -2| UInt16| Color Index  (only if header has colors)|
+| -2| UInt16| TexCoord Index  (only if header has texcoords)|
+
+## Vertex Data (LOD Mesh)
 
 | Size | Type | Description |
-| 2| UInt16| Position Index|
-| 2| UInt16| Normal Index (only if header has normals)|
-| 2| UInt16| Color Index  (only if header has colors)|
-| 2| UInt16| TexCoord Index  (only if header has texcoords)|
+| -1| Byte| Matrix Index|
+| -1| Byte| Tex0 Matrix Index?|
+| -1| Byte| Position Index|
+| -1| Byte| Normal Index (only if header has normals)|
 
 # Common
 
