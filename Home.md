@@ -8,4 +8,6 @@ Welcome to the LM_Research wiki!
 
 - PTH [(Path Animations)](https://github.com/KillzXGaming/LM_Research/wiki/PTH)
 
+- TMB [(Timing Animations)](https://github.com/KillzXGaming/LM_Research/wiki/TMB)
+
 - SLK [(Shape Key Animations)](https://github.com/KillzXGaming/LM_Research/wiki/SLK)
