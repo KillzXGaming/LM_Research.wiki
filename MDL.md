@@ -197,9 +197,9 @@ Note if op code is 0, skip to next one
 if normals count > 0
 | -0x04 | 2| UInt16| Normal Index|
 if colors count > 0
-| -0x06 | 2| UInt16| Color Index|
+| -(Varies) | 2| UInt16| Color Index|
 if texcoords count > 0
-| -0x08 | 2| UInt16| TexCoord Index|
+| -(Varies) | 2| UInt16| TexCoord Index|
 
 # Common
 
