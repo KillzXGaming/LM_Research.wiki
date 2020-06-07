@@ -13,3 +13,5 @@ Welcome to the LM_Research wiki!
 - TXP[(Texture Pattern Animations)](https://github.com/KillzXGaming/LM_Research/wiki/TXP)
 
 - SLK [(Shape Key Animations)](https://github.com/KillzXGaming/LM_Research/wiki/SLK)
+
+- BFN [(Binary Font)](https://wiki.cloudmodding.com/tww/BFN)
