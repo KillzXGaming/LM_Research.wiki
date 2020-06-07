@@ -3,7 +3,9 @@ This file format (Ghost Entity Beacon) controls glow sprites used by ghosts. The
 ## Header
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 4 | UInt32| Sprite Count. |
+| -0x00 | 4 | UInt32| Count. |
+| -0x04 | 0x64 * Count | Sprite[Count] | Sprites. |
+
 
 ## Sprite
 | Offset | Size | Type | Description |
