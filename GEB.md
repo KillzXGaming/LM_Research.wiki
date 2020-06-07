@@ -30,3 +30,7 @@ This file format (Ghost Entity Beacon) controls glow sprites used by ghosts. The
 | --- | --- | --- | --- |
 | -0x00 | 4 | Float| X. |
 | -0x04 | 4 | Float| Y. |
+
+
+### Used resources
+ - https://github.com/opeyx/Dolhouse/blob/master/Dolhouse/Dolhouse/Engine/GEB.cs
