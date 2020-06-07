@@ -39,7 +39,7 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x68 | 4 |  UInt32 | [Material](https://github.com/KillzXGaming/LM_Research/wiki/MDL#material) Offset|
 | -0x6A | 4 |  UInt32 | [Sampler](https://github.com/KillzXGaming/LM_Research/wiki/MDL#sampler) Offset|
 | -0x6E | 4 |  UInt32 | [Shape](https://github.com/KillzXGaming/LM_Research/wiki/MDL#shape) Offset|
-| -0x72 | 4 |  UInt32 | Draw Elements Offset|
+| -0x72 | 4 |  UInt32 | [Draw Elements](https://github.com/KillzXGaming/LM_Research/wiki/MDL#draw-element) Offset|
 | -0x76 | 4 | Byte[8] | Padding |
 
 ## Positions
@@ -135,6 +135,24 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x05 | 1| Byte|WrapModeV|
 | -0x06 | 1| Byte|Unknown. |
 | -0x07 | 1| Byte|Unknown. |
+
+## Texture Offset
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 4 * | UInt32[Count] | Texture Offsets|
+
+## Texture
+
+| Offset | Size | Type | Description |
+| --- | --- | --- | --- |
+| -0x00 | 1| Byte | Format |
+| -0x01 | 1| Byte | Padding|
+| -0x02 | 2| UInt16| Width|
+| -0x04 | 2| UInt16| Height|
+| -0x06 | 26| Byte[26]| Padding|
+
+After is image data which the size is calculated based on width, height and format used.
 
 ## Matrix Data
 
