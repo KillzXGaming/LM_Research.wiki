@@ -193,13 +193,12 @@ Note if op code is 0, skip to next one
 | --- | --- | --- | --- |
 | -0x00 | 1| Byte| Tex0 Matrix Index|
 | -0x01 | 1| Byte| Tex1 Matrix Index|
-| -0x02 | 2| UInt16| Position Index|
-if normals count > 0
-| -0x04 | 2| UInt16| Normal Index|
-if colors count > 0
-| -(Varies) | 2| UInt16| Color Index|
-if texcoords count > 0
-| -(Varies) | 2| UInt16| TexCoord Index|
+
+| Size | Type | Description |
+| 2| UInt16| Position Index|
+| 2| UInt16| Normal Index (only if header has normals)|
+| 2| UInt16| Color Index  (only if header has colors)|
+| 2| UInt16| TexCoord Index  (only if header has texcoords)|
 
 # Common
 
