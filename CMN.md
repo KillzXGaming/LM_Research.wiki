@@ -14,8 +14,8 @@ Camera animations used in events.
 | -0x22 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Target Z. |
 | -0x28 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Unknown. |
 | -0x2E | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Field Of View. |
-| -0x34 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Unknown. |
-| -0x3A | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Unknown. |
+| -0x34 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Z Near. |
+| -0x3A | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Z Far. |
 
 ### Group
 
