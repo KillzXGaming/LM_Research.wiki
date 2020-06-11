@@ -6,16 +6,16 @@ Camera animations used in events.
 | --- | --- | --- | --- |
 | -0x00 | 2 | UInt16| Frame Count. |
 | -0x02 | 2 | UInt16| Padding. |
-| -0x04 | 6 | Group| Position X. |
-| -0x0A | 6 | Group| Position Y. |
-| -0x10 | 6 | Group| Position Z. |
-| -0x16 | 6 | Group| Target X. |
-| -0x1C | 6 | Group| Target Y. |
-| -0x22 | 6 | Group| Target Z. |
-| -0x28 | 6 | Group| Unknown. |
-| -0x2E | 6 | Group| Field Of View. |
-| -0x34 | 6 | Group| Unknown. |
-| -0x3A | 6 | Group| Unknown. |
+| -0x04 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Position X. |
+| -0x0A | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Position Y. |
+| -0x10 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Position Z. |
+| -0x16 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Target X. |
+| -0x1C | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Target Y. |
+| -0x22 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Target Z. |
+| -0x28 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Unknown. |
+| -0x2E | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Field Of View. |
+| -0x34 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Unknown. |
+| -0x3A | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Unknown. |
 
 ### Group
 
@@ -26,6 +26,8 @@ Camera animations used in events.
 | -0x04 | 2| UInt16| Element Count. |
 
 ## Key Data
+
+**Starts after 48 bytes in the file.**
 
 if element count is 1
 
