@@ -12,6 +12,8 @@ Welcome to the LM_Research wiki!
 
 ### Animations
 
+- CMN [(Camera Animations)](https://github.com/KillzXGaming/LM_Research/wiki/CMN)
+
 - ANIM [(BIN Node Animations)](https://github.com/KillzXGaming/LM_Research/wiki/ANM)
 
 - KEY [(MDL Skeleton Key Animations)](https://github.com/KillzXGaming/LM_Research/wiki/KEY)
