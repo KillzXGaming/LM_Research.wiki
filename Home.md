@@ -12,7 +12,9 @@ Welcome to the LM_Research wiki!
 
 ### Animations
 
-- KEY [(Skeleton Key Animations)](https://github.com/KillzXGaming/LM_Research/wiki/KEY)
+- ANIM [(BIN Node Animations)](https://github.com/KillzXGaming/LM_Research/wiki/ANM)
+
+- KEY [(MDL Skeleton Key Animations)](https://github.com/KillzXGaming/LM_Research/wiki/KEY)
 
 - PTH [(Path Animations)](https://github.com/KillzXGaming/LM_Research/wiki/PTH)
 
