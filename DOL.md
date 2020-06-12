@@ -25,7 +25,7 @@ This file controls all the game code. For those interested in testing edits, I s
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
 | -0x00 | 2 | Int16| Unknown. (0) |
-| -0x02 | 1 | Byte| Orientatio |
+| -0x02 | 1 | Byte| Orientation |
 | -0x03 | 1 | Byte| Unknown |
 
 ## Color
