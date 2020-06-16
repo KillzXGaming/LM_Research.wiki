@@ -37,10 +37,10 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 | -0x60 | 4 | UInt32 | [Offset to texture offset array.](https://github.com/KillzXGaming/LM_Research/wiki/MDL#texture-offset)|
 | -0x64 | 4 |  Byte[4]| Padding |
 | -0x68 | 4 |  UInt32 | [Material](https://github.com/KillzXGaming/LM_Research/wiki/MDL#material) Offset|
-| -0x6A | 4 |  UInt32 | [Sampler](https://github.com/KillzXGaming/LM_Research/wiki/MDL#sampler) Offset|
-| -0x6E | 4 |  UInt32 | [Shape](https://github.com/KillzXGaming/LM_Research/wiki/MDL#shape) Offset|
-| -0x72 | 4 |  UInt32 | [Draw Elements](https://github.com/KillzXGaming/LM_Research/wiki/MDL#draw-element) Offset|
-| -0x76 | 4 | Byte[8] | Padding |
+| -0x6C | 4 |  UInt32 | [Sampler](https://github.com/KillzXGaming/LM_Research/wiki/MDL#sampler) Offset|
+| -0x70 | 4 |  UInt32 | [Shape](https://github.com/KillzXGaming/LM_Research/wiki/MDL#shape) Offset|
+| -0x74 | 4 |  UInt32 | [Draw Elements](https://github.com/KillzXGaming/LM_Research/wiki/MDL#draw-element) Offset|
+| -0x78 | 4 | Byte[8] | Padding |
 
 **Note shapes may have additional packet data twice the header count. These are used for LOD meshes which have their own vertex data layout.**
 
