@@ -76,10 +76,10 @@ else
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
 | -0x00 | 2 | UInt16| Frame. |
-| -0x02 | 2 | UInt16| Value. |
-| -0x04 | 2 | UInt16| In Slope. |
+| -0x02 | 2 | Int16| Value. |
+| -0x04 | 2 | Int16| In Slope. |
 if joint slope flags = 0x80
-| -0x06 | 2 | UInt16| Out Slope. |
+| -0x06 | 2 | Int16| Out Slope. |
 
 To get the value and slope as floats, multiply by 0.001533981f.
 
