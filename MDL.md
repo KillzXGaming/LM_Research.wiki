@@ -93,10 +93,10 @@ The .mdl format is generally used for actor objects like ghosts or furniture.
 
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| -0x00 | 1| Byte| Unknown. |
+| -0x00 | 1| Byte| Normals Flags. 1 = normals. 3 = NBT data. |
 | -0x01 | 1| Byte| Unknown. |
-| -0x02 | 1| Byte| Unknown. |
-| -0x03 | 1| Byte| Unknown. |
+| -0x02 | 1| Byte| Surface Flags. Textureless objects use 0x6.|
+| -0x03 | 1| Byte| Unknown. 0 or 1. |
 | -0x04 | 2| UInt16 | Packet Count. |
 | -0x06 | 2| UInt16 | Packet Begin Index. |
 
