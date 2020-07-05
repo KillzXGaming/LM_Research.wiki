@@ -197,6 +197,7 @@ Note if op code is 0, skip to next one
 
 | Size | Type | Description |
 | --- | --- | --- |
+| -1| Byte| Matrix Index|
 | -1| Byte| Tex0 Matrix Index?|
 | -1| Byte| Tex1 Matrix Index?|
 | -2| UInt16| Position Index|
