@@ -16,6 +16,7 @@ Camera animations used in events.
 | -0x2E | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Field Of View. |
 | -0x34 | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Z Near. |
 | -0x3A | 6 | [Group](https://github.com/KillzXGaming/LM_Research/wiki/CMN#group)| Z Far. |
+| -0x40 | 4 | Float | Unknown. (1.18) |
 
 ### Group
 
@@ -27,7 +28,7 @@ Camera animations used in events.
 
 ## Key Data
 
-**Starts after 48 bytes in the file.**
+**Starts after 68 bytes in the file.**
 
 if element count is 1
 
