@@ -68,7 +68,7 @@ for (int i = 0; i < shapeCount; i++)
 }
 ```
 
-The amount should match the amounts used in the morph targets for that shape.
+The amount should match the position count used in the morph targets for that shape.
 The morph targets get their own positions and replace vertices at these indices.
 
 ## Vertex positions
