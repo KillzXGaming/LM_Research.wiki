@@ -1,0 +1,82 @@
+These files are shape/vertex morph data which store vertex data used to be blended with SLK animations.
+
+It starts with a header
+
+## Header
+
+| Offset | Size | Type    | Description                               |
+|--------|------|---------|-------------------------------------------|
+| 0x00   | 4    | UInt32  | Padding (always 0)                        |
+| 0x04   | 4    | UInt32  | Padding (always 0)                        |
+| 0x08   | 2    | UInt16  | Shape Count                              |
+| 0x0A   | 2    | UInt16  | Morph Target Count                       |
+| 0x0C   | 4    | UInt32  | Hash (unknown purpose)                   |
+| 0x10   | 4    | UInt32  | Shape Offset                             |
+| 0x14   | 4    | UInt32  | Morph Target Offset                      |
+| 0x18   | 4    | UInt32  | Vertex Positions Offset                  |
+| 0x1C   | 4    | UInt32  | Vertex Normals Offset                    |
+| 0x20   | 4    | UInt32  | Vertex Indices Offset (indexes positions to use) |
+| 0x24   | 4    | UInt32  | Unknown Offset (not used)                |
+| 0x28   | 4    | UInt32  | Morph Target Indices Offset              |
+| 0x2C   | 4    | UInt32  | Mdl Vertex Indices Offset                |
+
+## Shape Header
+This groups morph targets for blending.
+
+| Offset | Size | Type    | Description                  |
+|--------|------|---------|------------------------------|
+| 0x00   | 2    | UInt16  | Index                        |
+| 0x02   | 4    | UInt32  | Morph Target End Index (the last index of the morph target to use)|
+| 0x06   | 4    | UInt32  | Unknown (0)                  |
+| 0x0A   | 4    | UInt32  | Unknown (0)                  |
+| 0x0E   | 4    | UInt32  | Morph Target Count           |
+| 0x12   | 2    | UInt16  | VertexCount                  |
+
+To get the start index, subtract morph target end index by the morph target count. 
+
+## Morph Target 
+This section gets a list of morph positions and possibly normals to deform the mesh.
+
+| Offset | Size | Type    | Description                  |
+|--------|------|---------|------------------------------|
+| 0x00   | 2    | UInt16  | PositionCount |
+| 0x02   | 2    | UInt16  | PositionIndex |
+| 0x04   | 2    | UInt16  | NormalCount (not sure) |
+| 0x06   | 2    | UInt16  | NormalIndex (not sure) |
+
+## Vertex Indices
+This section is a ushort[]. You use the PositionIndex * 2 relative to the start of this section to read indices for the morph target. The value is a flag.
+
+A = unknown purpose.
+B = the index of the position
+AAAA BBBB BBBB BBBB 
+
+## Mdl Vertex Indices
+This section is a ushort[]. 
+These are read per shape using the shape VertexCount. Then they determine what vertex position index to swap with the morph targets that are being blended.
+
+## Vertex positions
+This section is a float[3]. These values are not negative. To find the correct placement, compute by.
+
+```
+if (originalPosition.x < 0) morphPosition.x = -morphPosition.x;
+if (originalPosition.y < 0) morphPosition.y = -morphPosition.y;
+if (originalPosition.z < 0) morphPosition.z = -morphPosition.z;
+```
+
+This example we get the original vertex position that is being swapped over, and see if its negative. This will determine what axis needs to be negative. The game does this as an optimization so the vertices can be mirrored.
+
+These are then read using the position index from Vertex Indices.
+
+## Vertex normals
+This section is a float[3]. These values are not negative. To find the correct placement, compute by.
+
+```
+if (originalNormal.x < 0) morphNormal.x = -morphNormal.x;
+if (originalNormal.y < 0) morphNormal.y = -morphNormal.y;
+if (originalNormal.z < 0) morphNormal.z = -morphNormal.z;
+
+It is not known how these are suppose to be read currently to use with morph targets.
+
+```
+
