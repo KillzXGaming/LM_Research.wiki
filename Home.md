@@ -5,6 +5,7 @@ Welcome to the LM_Research wiki!
 ### Model
 
 - MDL [(Actor Models)](https://github.com/KillzXGaming/LM_Research/wiki/MDL)
+- SLS [(Shape Morphs)](https://github.com/KillzXGaming/LM_Research/wiki/SLS)
 
 ### Glow
 
