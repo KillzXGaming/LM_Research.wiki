@@ -11,14 +11,14 @@ It starts with a header
 | 0x08   | 2    | UInt16  | Shape Count                              |
 | 0x0A   | 2    | UInt16  | Morph Target Count                       |
 | 0x0C   | 4    | UInt32  | Hash (unknown purpose)                   |
-| 0x10   | 4    | UInt32  | Shape Offset                             |
-| 0x14   | 4    | UInt32  | Morph Target Offset                      |
-| 0x18   | 4    | UInt32  | Vertex Positions Offset                  |
-| 0x1C   | 4    | UInt32  | Vertex Normals Offset                    |
-| 0x20   | 4    | UInt32  | Vertex Indices Offset (indexes positions to use) |
+| 0x10   | 4    | UInt32  | [Shape Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#shape-header)                             |
+| 0x14   | 4    | UInt32  | [Morph Target Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#morph-target)                     |
+| 0x18   | 4    | UInt32  | [Vertex Positions Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#mdl-vertex-indices)                  |
+| 0x1C   | 4    | UInt32  | [Vertex Normals Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#vertex-normals)                    |
+| 0x20   | 4    | UInt32  | [Vertex Indices Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#mdl-vertex-indices) |
 | 0x24   | 4    | UInt32  | Unknown Offset (not used)                |
 | 0x28   | 4    | UInt32  | Morph Target Indices Offset              |
-| 0x2C   | 4    | UInt32  | Mdl Vertex Indices Offset                |
+| 0x2C   | 4    | UInt32  | [Mdl Vertex Indices Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#mdl-vertex-indices)                |
 
 ## Shape Header
 This groups morph targets for blending.
