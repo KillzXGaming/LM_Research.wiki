@@ -46,11 +46,13 @@ This section is an array with Morph Target Count as the amount in the file heade
 | 0x06   | 2    | UInt16  | Normal Index (not sure) |
 
 ## Vertex Indices
-This section is a ushort[]. You use the PositionIndex * 2 relative to the start of this section to read indices for the morph target. The value is a flag.
+This section is a ushort[]. You use the Position Index * 2 in a Morph Target relative to the start of this section to read indices. The value is a flag.
 
 A = unknown purpose.
 B = the index of the position
 AAAA BBBB BBBB BBBB 
+
+With position index, you can then read the [vertex positions](https://github.com/KillzXGaming/LM_Research/wiki/SLS#vertex-positions).
 
 ## Mdl Vertex Indices
 This section is a ushort[]. 
