@@ -17,7 +17,7 @@ It starts with a header
 | 0x1C   | 4    | UInt32  | [Vertex Normals Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#vertex-normals)                    |
 | 0x20   | 4    | UInt32  | [Vertex Indices Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#vertex-indices) |
 | 0x24   | 4    | UInt32  | Unknown Offset (not used)                |
-| 0x28   | 4    | UInt32  | Morph Target Indices Offset              |
+| 0x28   | 4    | UInt32  | [Morph Target Indices Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#morph-target-indices)              |
 | 0x2C   | 4    | UInt32  | [Mdl Vertex Indices Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#mdl-vertex-indices)                |
 
 ## Shape Header
@@ -99,7 +99,7 @@ It is not known how these are suppose to be read currently to use with morph tar
 ## Morph Target Indices
 This section is a ushort[]. 
 
-These determine the index values for morph targets from SLK https://github.com/KillzXGaming/LM_Research/wiki/SLK#shape-index-list
+These determine the index values for morph targets from [SLK](https://github.com/KillzXGaming/LM_Research/wiki/SLK#shape-index-list)
 
 The shape index list determines the starting index and the counter section for amount of morphs to use.
 Then the morph targets are used for blending in SLK.
