@@ -95,3 +95,11 @@ if (originalNormal.z < 0) morphNormal.z = -morphNormal.z;
 It is not known how these are suppose to be read currently to use with morph targets.
 
 ```
+
+## Morph Target Indices
+This section is a ushort[]. 
+
+These determine the index values for morph targets from SLK https://github.com/KillzXGaming/LM_Research/wiki/SLK#shape-index-list
+
+The shape index list determines the starting index and the counter section for amount of morphs to use.
+Then the morph targets are used for blending in SLK.
