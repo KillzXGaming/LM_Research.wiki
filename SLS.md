@@ -58,6 +58,19 @@ With position index, you can then read the [vertex positions](https://github.com
 This section is a ushort[]. 
 These are read per shape using the shape VertexCount. Then they determine what vertex position index to swap with the morph targets that are being blended.
 
+You can read these like
+
+```
+for (int i = 0; i < shapeCount; i++)
+{
+    # Indices in the mdl
+    indices = readUint16s(shapeHeaders[i].VertexCount)
+}
+```
+
+The amount should match the amounts used in the morph targets for that shape.
+The morph targets get their own positions and replace vertices at these indices.
+
 ## Vertex positions
 This section is a float[3]. These values are not negative. To find the correct placement, compute by.
 
