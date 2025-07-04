@@ -82,7 +82,7 @@ if (originalPosition.z < 0) morphPosition.z = -morphPosition.z;
 
 This example we get the original vertex position that is being swapped over, and see if its negative. This will determine what axis needs to be negative. The game does this as an optimization so the vertices can be mirrored.
 
-These are then read using the position index from Vertex Indices.
+You get the originalPosition to replace by getting the [mdl indices](https://github.com/KillzXGaming/LM_Research/wiki/SLS#mdl-vertex-indices) from the shape used.
 
 ## Vertex normals
 This section is a float[3]. These values are not negative. To find the correct placement, compute by.
