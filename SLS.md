@@ -82,4 +82,3 @@ if (originalNormal.z < 0) morphNormal.z = -morphNormal.z;
 It is not known how these are suppose to be read currently to use with morph targets.
 
 ```
-
