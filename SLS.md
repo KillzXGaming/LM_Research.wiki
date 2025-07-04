@@ -21,7 +21,7 @@ It starts with a header
 | 0x2C   | 4    | UInt32  | [Mdl Vertex Indices Offset](https://github.com/KillzXGaming/LM_Research/wiki/SLS#mdl-vertex-indices)                |
 
 ## Shape Header
-This groups morph targets for blending.
+This groups morph targets for blending. This section is an array with Shape Count as the amount.
 
 | Offset | Size | Type    | Description                  |
 |--------|------|---------|------------------------------|
@@ -36,6 +36,7 @@ To get the start index, subtract morph target end index by the morph target coun
 
 ## Morph Target 
 This section gets a list of morph positions and possibly normals to deform the mesh.
+This section is an array with Morph Target Count as the amount in the file header.
 
 | Offset | Size | Type    | Description                  |
 |--------|------|---------|------------------------------|
