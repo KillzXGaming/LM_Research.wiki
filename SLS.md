@@ -101,5 +101,5 @@ This section is a ushort[].
 
 These determine the index values for morph targets from [SLK](https://github.com/KillzXGaming/LM_Research/wiki/SLK#shape-index-list)
 
-The shape index list determines the starting index and the counter section for amount of morphs to use.
+The shape index list in SLK determines the starting index and the counter section in SLK for amount of morphs to use.
 Then the morph targets are used for blending in SLK.
