@@ -30,7 +30,7 @@ This groups morph targets for blending. This section is an array with Shape Coun
 | 0x06   | 4    | UInt32  | Unknown (0)                  |
 | 0x0A   | 4    | UInt32  | Unknown (0)                  |
 | 0x0E   | 4    | UInt32  | Morph Target Count           |
-| 0x12   | 2    | UInt16  | VertexCount                  |
+| 0x12   | 2    | UInt16  | Vertex Count                  |
 
 To get the start index, subtract morph target end index by the morph target count. 
 
@@ -40,10 +40,10 @@ This section is an array with Morph Target Count as the amount in the file heade
 
 | Offset | Size | Type    | Description                  |
 |--------|------|---------|------------------------------|
-| 0x00   | 2    | UInt16  | PositionCount |
-| 0x02   | 2    | UInt16  | PositionIndex |
-| 0x04   | 2    | UInt16  | NormalCount (not sure) |
-| 0x06   | 2    | UInt16  | NormalIndex (not sure) |
+| 0x00   | 2    | UInt16  | Position Count |
+| 0x02   | 2    | UInt16  | Position Index |
+| 0x04   | 2    | UInt16  | Normal Count (not sure) |
+| 0x06   | 2    | UInt16  | Normal Index (not sure) |
 
 ## Vertex Indices
 This section is a ushort[]. You use the PositionIndex * 2 relative to the start of this section to read indices for the morph target. The value is a flag.
